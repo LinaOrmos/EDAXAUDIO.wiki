@@ -7,6 +7,7 @@ Diana Urquiza, Oscar Tuxpan, Santiago Rentería y Carolina Ortega.
 *Santiago Rentería continúa trabajando el Plugin en C++, Utiliza el Xcode
 *Se crea un proyecto en Github para los videos.
 https://github.com/LinaOrmos/EDAXAUDIO.git
+Se habla de la posibilidad de recibir fondos por parte del ITESM
 
 7 de Octubre
 Se toma la decisión de utilizar las tarjetas Tiva. Quedamos en espera de que el Ingeniero Benjamín nos brinde el material.
