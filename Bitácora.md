@@ -1,4 +1,4 @@
-!8 de Octubre
+18 de Octubre
 Reunión a las 12:00pm
 El Ingeniero Benjamín realizó la entrega de 3 Tarjetas Tiva Serie C TM4C1294. Las tarjetas fueron repartidas entre el Ingeniero Oscar Tuxpan, Santiago Renteria y Carolina Ortega; correspondiéndole a cada uno una de las anteriores.
 
