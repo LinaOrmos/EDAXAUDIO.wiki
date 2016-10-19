@@ -1,3 +1,7 @@
+!8 de Octubre
+Reunión a las 12:00pm
+El Ingeniero Benjamín realizó la entrega de 3 Tarjetas Tiva Serie C TM4C1294. Las tarjetas fueron repartidas entre el Ingeniero Oscar Tuxpan, Santiago Renteria y Carolina Ortega; correspondiéndole a cada uno una de las anteriores.
+
 14 de Octubre Reunión a las 2:30 pm Asisten: Diana Urquiza, Oscar Tuxpan, Santiago Rentería y Carolina Ortega. *Santiago Rentería continúa trabajando el Plugin en C++, Utiliza el Xcode *Se crea un proyecto en Github para los videos. https://github.com/LinaOrmos/EDAXAUDIO.git Se habla de la posibilidad de recibir fondos por parte del ITESM para financiar el proyecto.
 
 7 de Octubre Se toma la decisión de utilizar las tarjetas Tiva. Quedamos en espera de que el Ingeniero Benjamín nos brinde el material.
